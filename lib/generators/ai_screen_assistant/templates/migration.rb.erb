@@ -1,0 +1,20 @@
+# frozen_string_literal: true
+
+class CreateAiScreenAssistantTables < ActiveRecord::Migration[<%= "#{ActiveRecord::VERSION::MAJOR}.#{ActiveRecord::VERSION::MINOR}" %>]
+  def change
+    create_table :ai_screen_assistant_conversations do |t|
+      t.string :external_thread_id, null: false
+      t.json :metadata, null: false, default: {}
+      t.timestamps
+    end
+    add_index :ai_screen_assistant_conversations, :external_thread_id, unique: true
+
+    create_table :ai_screen_assistant_messages do |t|
+      t.references :conversation, null: false, foreign_key: { to_table: :ai_screen_assistant_conversations }
+      t.string :role, null: false
+      t.text :content, null: false
+      t.json :metadata, null: false, default: {}
+      t.timestamps
+    end
+  end
+end

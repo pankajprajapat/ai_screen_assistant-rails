@@ -1,0 +1,16 @@
+# frozen_string_literal: true
+
+# Configure AiScreenAssistant::ChatOrchestrator and assign it to any controller that includes
+# AiScreenAssistant::Rails::ChatEndpoint, for example:
+#
+#   class Api::AssistantController < ApplicationController
+#     include AiScreenAssistant::Rails::ChatEndpoint
+#     self.ai_screen_assistant_orchestrator = Rails.application.config.x.ai_screen_assistant.orchestrator
+#   end
+#
+#   # config/application.rb
+#   config.x.ai_screen_assistant.orchestrator = AiScreenAssistant::ChatOrchestrator.new(
+#     provider: AiScreenAssistant::Providers::OpenAiProvider.new,
+#     store: AiScreenAssistant::Rails::ActiveRecordStore.new,
+#     credential_resolver: AiScreenAssistant::Credentials::EnvResolver.new("OPENAI_API_KEY")
+#   )
