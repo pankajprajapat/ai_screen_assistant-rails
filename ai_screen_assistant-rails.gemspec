@@ -9,9 +9,12 @@ Gem::Specification.new do |spec|
   spec.version = AiScreenAssistant::Rails::VERSION
   spec.authors = ["pankajkumar.jec@gmail.com"]
   spec.summary = "Rails integration for ai_screen_assistant (ActiveRecord store, controller concern, install generator)"
-  spec.homepage = "https://github.com/pankajprajapat/ai_screen_assistant"
+  spec.homepage = "https://github.com/pankajprajapat/ai_screen_assistant-rails"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.1.0"
+
+  spec.metadata["source_code_uri"] = "https://github.com/pankajprajapat/ai_screen_assistant-rails"
+  spec.metadata["changelog_uri"] = "https://github.com/pankajprajapat/ai_screen_assistant-rails/blob/main/CHANGELOG.md"
 
   spec.files = Dir.chdir(__dir__) do
     Dir["lib/**/*", "app/**/*", "README.md", "LICENSE.txt", "CHANGELOG.md"].select { |f| File.file?(f) }

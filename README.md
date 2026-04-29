@@ -1,6 +1,8 @@
 # ai_screen_assistant-rails
 
-Rails integration for [`ai_screen_assistant`](../ai_screen_assistant/): **ActiveRecord-backed conversation store**, **Engine**, and a **controller concern** for JSON chat endpoints.
+**Source:** [github.com/pankajprajapat/ai_screen_assistant-rails](https://github.com/pankajprajapat/ai_screen_assistant-rails)
+
+Rails integration for [`ai_screen_assistant`](https://github.com/pankajprajapat/ai_screen_assistant): **ActiveRecord-backed conversation store**, **Engine**, and a **controller concern** for JSON chat endpoints.
 
 ## Install
 
@@ -56,5 +58,4 @@ Top-level or under `chat` key:
 
 ## Security
 
-Use strong authentication on the controller, rate limits (`rack-attack`), and never expose provider API keys to the client. See the core gem README for the threat model.
-# ai_screen_assistant-rails
+Use strong authentication on the controller, rate limits (`rack-attack`), and never expose provider API keys to the client. See the [core gem README](https://github.com/pankajprajapat/ai_screen_assistant/blob/main/README.md) for the threat model.
